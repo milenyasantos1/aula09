@@ -1,0 +1,27 @@
+.caixa {
+    display: flex;
+    justify-content: center;
+}
+
+.imagen img{
+    padding: 5%;
+    margin: 31%;
+    width: 1269px;
+}
+
+.conteudo2{
+    background-color: gray;
+    text-align: center;
+    margin: 12%;
+    padding: 12%;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.icon{
+    width: 60px;
+}
+
+
+
+
